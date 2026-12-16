@@ -8,6 +8,6 @@
     "mysql": "github:mysqljs/mysql",
     "mysql2": "^3.3.1",
     "nodemon": "^2.0.22",
-    "sequelize": "^6.31.1"
+    "sequelize": "^6.37.8"
   }
 }
